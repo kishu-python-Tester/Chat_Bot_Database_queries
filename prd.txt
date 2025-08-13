@@ -1,0 +1,5 @@
+Create the simple database sqlite 3 and keep some sample data 
+Create the chatbot with python lib not the open api's because i need to implement in project where my database is very secure i should not expose data outside
+if i ask any question it should transdform my message in to query and fetch data according
+it should be smart enough to understand human language
+dont hard code the messages it should be trained properly
